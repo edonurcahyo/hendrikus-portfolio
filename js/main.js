@@ -88,7 +88,7 @@ function closeLightbox() {
   lightboxTrigger = null;
 }
 
-document.querySelectorAll('.screenshot-link, .project-image, .project-image-link').forEach(link => {
+document.querySelectorAll('.screenshot-link, .project-image, .project-image-link, .cert-preview').forEach(link => {
   link.addEventListener('click', function (e) {
     e.preventDefault();
     const img = this.querySelector('.project-screenshot, img');
